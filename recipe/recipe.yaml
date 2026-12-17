@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: quantem
-  version: "0.1.10"
+  version: "0.1.11"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/quantem-${{ version }}.tar.gz
-  sha256: 168b4e4c2ea1acde36613befc7b8d136b730b9709d9e5bb47ee7dcb052e80e29
+  sha256: e95d7d4ae76aa3836c5654d04f102356e48da15f0c754747d492128a4bf34eb7
   patches:
     - removing-em-database-from-deps.0.1.10.patch
 
