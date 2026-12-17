@@ -9,7 +9,7 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/quantem-${{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/quantem-${{ version }}.tar.gz
   sha256: e95d7d4ae76aa3836c5654d04f102356e48da15f0c754747d492128a4bf34eb7
   patches:
     - removing-em-database-from-deps.0.1.10.patch
